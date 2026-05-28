@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="currencies">
+        <item>RUB (рубль)</item>
+        <item>USD (доллар)</item>
+    </string-array>
+</resources>
